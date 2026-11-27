@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" role="img" aria-label="Skizze: sechs Personen sitzen auf einem Podium unter einer Leinwand, eine Person spricht. Im Vordergrund das Publikum von hinten, eine Person hebt die Hand.">
+  <circle cx="380" cy="235" r="215" fill="#E4EFED"/>
+
+  <!-- screen -->
+  <rect x="300" y="56" width="160" height="88" fill="#FFFFFF" stroke="#14212F" stroke-width="2.5"/>
+  <path d="M322 82 H438 M322 98 H418 M322 118 H392" stroke="#B9D5D0" stroke-width="3" stroke-linecap="round"/>
+  <path d="M380 144 V158" stroke="#14212F" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- speech bubble over speaker -->
+  <path d="M494 96 H566 Q578 96 578 108 V132 Q578 144 566 144 H530 L518 158 L518 144 H494 Q482 144 482 132 V108 Q482 96 494 96 Z" fill="#FFFFFF" stroke="#1D5E5A" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M498 113 H562 M498 127 H544" stroke="#1D5E5A" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- panel: six seated figures -->
+  <g fill="#FFFFFF" stroke="#14212F" stroke-width="2.5" stroke-linejoin="round">
+    <circle cx="140" cy="196" r="20"/>
+    <path d="M102 300 V262 C102 236, 120 224, 140 224 C160 224, 178 236, 178 262 V300 Z"/>
+    <circle cx="236" cy="196" r="20"/>
+    <path d="M198 300 V262 C198 236, 216 224, 236 224 C256 224, 274 236, 274 262 V300 Z"/>
+    <circle cx="332" cy="196" r="20"/>
+    <path d="M294 300 V262 C294 236, 312 224, 332 224 C352 224, 370 236, 370 262 V300 Z"/>
+    <circle cx="428" cy="196" r="20"/>
+    <path d="M390 300 V262 C390 236, 408 224, 428 224 C448 224, 466 236, 466 262 V300 Z"/>
+    <circle cx="524" cy="196" r="20" stroke="#1D5E5A"/>
+    <path d="M486 300 V262 C486 236, 504 224, 524 224 C544 224, 562 236, 562 262 V300 Z" stroke="#1D5E5A"/>
+    <circle cx="620" cy="196" r="20"/>
+    <path d="M582 300 V262 C582 236, 600 224, 620 224 C640 224, 658 236, 658 262 V300 Z"/>
+  </g>
+  <!-- microphone of the speaker -->
+  <path d="M540 252 L552 230" stroke="#1D5E5A" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- glasses on small tables -->
+  <g fill="#FFFFFF" stroke="#1D5E5A" stroke-width="2">
+    <rect x="180" y="284" width="12" height="16"/>
+    <rect x="374" y="284" width="12" height="16"/>
+    <rect x="566" y="284" width="12" height="16"/>
+  </g>
+
+  <!-- stage edge -->
+  <path d="M84 300 H676" stroke="#14212F" stroke-width="3" stroke-linecap="round"/>
+  <path d="M120 300 V330 M640 300 V330" stroke="#B9D5D0" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- audience from behind -->
+  <g fill="#FFFFFF" stroke="#14212F" stroke-width="2.5" stroke-linejoin="round">
+    <circle cx="238" cy="374" r="17"/>
+    <path d="M206 430 C206 406, 220 396, 238 396 C256 396, 270 406, 270 430"/>
+    <circle cx="332" cy="378" r="17"/>
+    <path d="M300 434 C300 410, 314 400, 332 400 C350 400, 364 410, 364 434"/>
+    <circle cx="526" cy="376" r="17"/>
+    <path d="M494 432 C494 408, 508 398, 526 398 C544 398, 558 408, 558 432"/>
+  </g>
+  <!-- the question from the audience: raised hand -->
+  <path d="M446 404 L462 344" stroke="#1D5E5A" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="464" cy="336" r="7" fill="#FFFFFF" stroke="#1D5E5A" stroke-width="2.5"/>
+  <g fill="#FFFFFF" stroke="#1D5E5A" stroke-width="2.5" stroke-linejoin="round">
+    <circle cx="428" cy="380" r="17"/>
+    <path d="M396 436 C396 412, 410 402, 428 402 C446 402, 460 412, 460 436"/>
+  </g>
+</svg>
