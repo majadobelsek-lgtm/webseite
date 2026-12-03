@@ -20,3 +20,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 
 /* Form status message (contact / subscribe forms) */
 .form-note { font-size: 14px; color: #4D5966; margin: 0; }
+
+/* Article header illustration: desktop only (hidden where it would stack under the title) */
+@media (max-width: 999px) {
+  .desktop-only { display: none !important; }
+}
