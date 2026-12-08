@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" role="img" aria-label="Skizze: Eine Therapeutin und eine Patientin sitzen sich gegenüber. Auf dem Tisch zwischen ihnen hört ein Telefon mit. Ein Pfeil führt vom Telefon zu einer Feedbackkarte bei der Therapeutin, mit Häkchen, einem Verbesserungspfeil und einem Stern.">
+  <circle cx="380" cy="235" r="215" fill="#E4EFED"/>
+
+  <!-- floor -->
+  <path d="M150 390 H610" stroke="#14212F" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- ===== therapist (left, facing right) ===== -->
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- chair -->
+    <path d="M168 248 V388 M168 330 H246 M240 330 V388" fill="none" stroke="#14212F" stroke-width="2.5"/>
+    <!-- legs -->
+    <path d="M206 324 H272 V382" fill="none" stroke="#14212F" stroke-width="14"/>
+    <path d="M272 386 H292" stroke="#14212F" stroke-width="8"/>
+    <!-- torso -->
+    <path d="M198 230 Q186 232 184 250 L182 318 Q182 330 194 330 L232 330 Q240 330 240 320 L236 252 Q234 232 222 230 Z" fill="#1D5E5A"/>
+    <!-- arm resting towards the table -->
+    <path d="M228 246 L262 284 L298 296" fill="none" stroke="#1D5E5A" stroke-width="12"/>
+    <circle cx="302" cy="296" r="6" fill="#FFFFFF" stroke="#14212F" stroke-width="2"/>
+    <!-- head + hair -->
+    <circle cx="212" cy="204" r="22" fill="#FFFFFF" stroke="#14212F" stroke-width="2.5"/>
+    <path d="M190 203 Q191 180 213 180 Q235 181 235 201 Q223 192 207 194 Q197 196 190 203 Z" fill="#14212F"/>
+  </g>
+
+  <!-- ===== patient (right, facing left) ===== -->
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M592 248 V388 M592 330 H514 M520 330 V388" fill="none" stroke="#14212F" stroke-width="2.5"/>
+    <path d="M554 324 H488 V382" fill="none" stroke="#14212F" stroke-width="14"/>
+    <path d="M488 386 H468" stroke="#14212F" stroke-width="8"/>
+    <path d="M562 230 Q574 232 576 250 L578 318 Q578 330 566 330 L528 330 Q520 330 520 320 L524 252 Q526 232 538 230 Z" fill="#DAB49A"/>
+    <path d="M532 246 L498 284 L462 296" fill="none" stroke="#DAB49A" stroke-width="12"/>
+    <circle cx="458" cy="296" r="6" fill="#FFFFFF" stroke="#14212F" stroke-width="2"/>
+    <circle cx="548" cy="204" r="22" fill="#FFFFFF" stroke="#14212F" stroke-width="2.5"/>
+    <path d="M526 210 Q522 180 548 180 Q574 180 572 208 L574 230 Q566 222 566 202 Q556 193 540 195 Q531 199 530 212 L528 230 Q522 222 526 210 Z" fill="#14212F"/>
+  </g>
+
+  <!-- ===== table ===== -->
+  <rect x="290" y="300" width="180" height="8" rx="3" fill="#14212F"/>
+  <path d="M312 308 V388 M448 308 V388" stroke="#14212F" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- ===== listening phone ===== -->
+  <rect x="366" y="254" width="28" height="46" rx="5" fill="#FFFFFF" stroke="#14212F" stroke-width="2.5"/>
+  <path d="M374 274 V282 M378 269 V287 M382 271 V285 M386 275 V281" stroke="#1D5E5A" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="380" cy="293" r="2.5" fill="#1D5E5A"/>
+  <g fill="none" stroke="#1D5E5A" stroke-width="2.5" stroke-linecap="round" stroke-opacity="0.7">
+    <path d="M355 266 Q349 278 355 290"/>
+    <path d="M345 259 Q335 278 345 297"/>
+    <path d="M405 266 Q411 278 405 290"/>
+    <path d="M415 259 Q425 278 415 297"/>
+  </g>
+
+  <!-- ===== feedback to the therapist ===== -->
+  <path d="M372 246 C368 176 320 132 242 118" fill="none" stroke="#1D5E5A" stroke-width="2.5" stroke-dasharray="6 6" stroke-linecap="round"/>
+  <path d="M246 111 L234 118 L246 125" fill="none" stroke="#1D5E5A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <g transform="translate(40 0)">
+  <rect x="66" y="68" width="124" height="100" rx="8" fill="#FFFFFF" stroke="#14212F" stroke-width="2.5"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="90" cy="95" r="10" fill="#1D5E5A"/>
+    <path d="M85.5 95 L89 98.5 L95 92" fill="none" stroke="#FFFFFF" stroke-width="2.3"/>
+    <path d="M110 95 H170" stroke="#1D5E5A" stroke-opacity="0.45" stroke-width="7"/>
+    <circle cx="90" cy="121" r="10" fill="#1D5E5A"/>
+    <path d="M85.5 121 L89 124.5 L95 118" fill="none" stroke="#FFFFFF" stroke-width="2.3"/>
+    <path d="M110 121 H162" stroke="#1D5E5A" stroke-opacity="0.45" stroke-width="7"/>
+    <circle cx="90" cy="147" r="10" fill="none" stroke="#8A5A3F" stroke-width="2.3"/>
+    <path d="M90 152 V142 M86 146 L90 142 L94 146" fill="none" stroke="#8A5A3F" stroke-width="2.1"/>
+    <path d="M110 147 H166" stroke="#8A5A3F" stroke-opacity="0.45" stroke-width="7"/>
+  </g>
+  <!-- mastery star -->
+  <circle cx="190" cy="68" r="15" fill="#8A5A3F"/>
+  <path d="M190 60 L192.1 65.1 L197.6 65.5 L193.4 69.1 L194.7 74.5 L190 71.6 L185.3 74.5 L186.6 69.1 L182.4 65.5 L187.9 65.1 Z" fill="#FFFFFF"/>
+  </g>
+</svg>

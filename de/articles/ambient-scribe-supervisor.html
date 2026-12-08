@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Der Ambient Scribe als Supervisor: KI-Feedback zur therapeutischen Allianz – Dr. med. Maja Dobelsek</title>
+<meta name="description" content="Das Transkript des Ambient Scribes kann mehr als dokumentieren: Es liefert nach jeder Sitzung Feedback zur therapeutischen Allianz. Mit einem Prompt zum Kopieren.">
+<link rel="alternate" hreflang="en" href="https://majadobelsek.com/articles/ambient-scribe-supervisor.html">
+<link rel="alternate" hreflang="de" href="https://majadobelsek.com/de/articles/ambient-scribe-supervisor.html">
+<link rel="alternate" hreflang="x-default" href="https://majadobelsek.com/articles/ambient-scribe-supervisor.html">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../css/site.css">
+</head>
+<body>
+<div style="font-family: 'DM Sans', Arial, sans-serif; color: #14212F; background: #F7F7F4; font-size: 16px; line-height: 1.6">
+
+<!-- SITE HEADER (identical on every page except aria-current; update all pages together) -->
+<header style="border-bottom: 1px solid #DCE1DE; background: #F7F7F4">
+<div style="max-width: 1200px; margin: 0 auto; padding: 16px clamp(20px, 5vw, 48px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px">
+<a href="../" style="text-decoration: none; color: #14212F; display: flex; flex-direction: column; gap: 0px">
+<span style="font-family: 'Libre Baskerville', Georgia, serif; font-size: 23px; font-weight: 600; letter-spacing: -0.01em; line-height: 1.2">Dr. med. Maja Dobelsek</span>
+<span style="font-size: 12px; color: #4D5966; letter-spacing: 0.06em; text-transform: uppercase">Psychiatrie · KI · Implementierung</span>
+</a>
+<nav aria-label="Hauptmenü" style="display: flex; flex-wrap: wrap; align-items: center; gap: 0px 26px; font-size: 15px">
+<a href="../research.html" style="color: #14212F; text-decoration: none; display: inline-block; padding: 12px 0">Forschung</a>
+<a href="../articles/" aria-current="page" style="color: #1D5E5A; font-weight: 600; text-decoration: none; display: inline-block; padding: 12px 0">Artikel</a>
+<a href="../speaking.html" style="color: #14212F; text-decoration: none; display: inline-block; padding: 12px 0">Vorträge</a>
+<a href="../about.html" style="color: #14212F; text-decoration: none; display: inline-block; padding: 12px 0">Über mich</a>
+<!-- COURSES HIDDEN until the course page is ready: <a href="../courses.html" style="color: #14212F; text-decoration: none; display: inline-block; padding: 12px 0">Courses</a> -->
+<span style="font-size: 13px; color: #4D5966; display: inline-flex; gap: 6px; align-items: center"><a href="../../articles/ambient-scribe-supervisor.html" lang="en" hreflang="en" style="color: #4D5966; text-decoration: none; display: inline-block; padding: 12px 0">EN</a><span aria-hidden="true">/</span><span style="font-weight: 600; color: #14212F">DE</span></span>
+<a href="../contact.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 1px solid #14212F; border-radius: 6px; color: #14212F; text-decoration: none; font-weight: 500">Kontakt aufnehmen</a>
+</nav>
+</div>
+</header>
+<!-- /SITE HEADER -->
+
+<main>
+<article>
+<header style="padding: clamp(40px, 6vw, 80px) clamp(20px, 5vw, 48px) clamp(32px, 4vw, 48px)">
+<div style="max-width: 1100px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; gap: 32px 56px">
+<div style="flex: 3 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+<a href="./" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; color: #4D5966; font-size: 14px; text-decoration: none"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"></path><path d="M11 6l-6 6 6 6"></path></svg>Alle Artikel</a>
+<p style="margin: 0; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 700; color: #8A5A3F">Essay · Ambient Scribes</p>
+<h1 style="margin: 0; font-family: 'Libre Baskerville', Georgia, serif; font-size: clamp(34px, 4vw, 50px); line-height: 1.15; font-weight: 400; letter-spacing: -0.045em">Der Ambient Scribe als Supervisor: KI-Feedback zur therapeutischen Allianz</h1>
+<p style="margin: 0; font-family: 'Libre Baskerville', Georgia, serif; font-style: italic; font-size: clamp(19px, 1.8vw, 23px); line-height: 1.5; color: #40515A">Wie aus dem Transkript jeder Sitzung Supervision wird</p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; padding-top: 18px; border-top: 1px solid #DCE1DE">
+<span style="display: flex; align-items: center; gap: 12px">
+<img src="../../images/portrait.jpg?v=2" alt="" aria-hidden="true" style="width: 48px; height: 48px; border-radius: 50%; object-fit: cover; object-position: 38% 25%; flex: 0 0 48px">
+<span style="display: flex; flex-direction: column; line-height: 1.35"><span style="font-weight: 600">Dr. med. Maja Dobelsek</span><span style="font-size: 14px; color: #4D5966">Psychiaterin · Doktorandin, HSG</span></span>
+</span>
+<span style="font-size: 14px; color: #4D5966">8. Dezember 2026 · 10 Min. Lesezeit</span>
+</div>
+</div>
+<figure class="desktop-only" style="flex: 2 1 320px; min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 10px">
+<img src="../../images/articles/ambient-scribe-supervisor.svg" alt="Skizze: Eine Therapeutin und eine Patientin sitzen sich gegenüber. Auf dem Tisch zwischen ihnen hört ein Telefon mit. Ein Pfeil führt vom Telefon zu einer Feedbackkarte für die Therapeutin, mit Häkchen, einem Verbesserungspfeil und einem Stern." width="760" height="470" style="width: 100%; height: auto; display: block">
+<figcaption style="font-size: 13px; line-height: 1.5; color: #4D5966; text-align: center">Der Scribe hört mit, und aus dem Transkript wird Feedback für die Therapeutin: was gut lief, was besser geht, Schritt für Schritt zur tragfähigen Allianz.</figcaption>
+</figure>
+</div>
+</header>
+
+<!-- ARTICLE BODY: 19px, max 680px. Use only these elements: p, h2, blockquote, ul/ol, sup (reference number). -->
+<div style="padding: 8px clamp(20px, 5vw, 48px) clamp(48px, 6vw, 80px)">
+<div style="max-width: 680px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px; font-size: 19px; line-height: 1.75; color: #24323D">
+<div style="display: flex; gap: 12px; align-items: flex-start; background: #FFFFFF; border: 1px solid #DCE1DE; border-radius: 8px; padding: 16px 18px; font-size: 15px; line-height: 1.55; color: #40515A">
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8A5A3F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex: 0 0 20px; margin-top: 2px"><path d="M12 20h9"></path><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"></path></svg>
+<span><b style="color: #14212F">Persönliche Perspektive.</b> Dieser Text gibt nicht die Position meines Arbeitgebers wieder.</span>
+</div>
+<p style="margin: 0"><b>Jede Klinik, die einen KI-Ambient-Scribe einsetzt, hat bereits das beste Material für die Ausbildung ihrer Therapeut:innen: das Wortprotokoll jeder Sitzung.</b> Mit einem einzigen Prompt lässt sich daraus nach jedem Gespräch ein kurzes Supervisionsfeedback erstellen: drei Dinge, die gut gelaufen sind, und drei, die besser gehen. Im Fokus stehen die therapeutische Allianz, verpasste Türöffner und gewaltfreie Kommunikation. Für Kaderärzt:innen, Oberpsycholog:innen und Klinikleitungen heisst das: Mit der automatischen Dokumentation verlieren sie den Bericht als Kompetenznachweis, gewinnen aber einen Blick auf das, was in der Behandlung am meisten zählt.</p>
+<p style="margin: 0"><b>Kurz gesagt</b></p>
+<ul style="margin: 0; padding-left: 26px; display: flex; flex-direction: column; gap: 10px"><li>Die Allianz ist einer der robustesten Prädiktoren für den Behandlungserfolg, in der Psychotherapie und in der medikamentösen Behandlung.</li><li>Videoaufnahmen sind das beste Feedbackinstrument der Weiterbildung, werden aber selten gemacht. Das Transkript liegt dagegen schon vor.</li><li>Ein einfacher Prompt liefert nach jeder Sitzung drei Stärken und drei Verbesserungen, jeweils mit Zitat und konkretem Formulierungsvorschlag.</li><li>Vorgesetzte können die Weiterbildung gezielter steuern, wenn das Feedback regelmässig in der Supervision besprochen wird.</li><li>Der Use Case liegt ausserhalb der vermarkteten Zweckbestimmung, macht den Scribe aber nicht zum Medizinprodukt, solange das Feedback die Kommunikation der Fachperson betrifft und nicht die Patient:in.</li></ul>
+<h2 style="margin: 16px 0 0 0; font-family: 'Libre Baskerville', Georgia, serif; font-size: 28px; line-height: 1.25; font-weight: 400; letter-spacing: -0.035em; color: #14212F">Warum die Allianz der richtige Hebel ist</h2>
+<p style="margin: 0">Kaum ein Wirkfaktor ist so gut untersucht wie die therapeutische Allianz. Die grosse Metaanalyse von Flückiger und Kolleg:innen fasst 295 Studien mit über 30'000 Patient:innen zusammen<sup style="font-size: 12px; color: #8A5A3F">1</sup>. Der Zusammenhang zwischen Allianz und Therapieergebnis liegt bei r = .28, was etwa d = .58 entspricht. Er zeigt sich unabhängig davon, wer die Allianz einschätzt, welche Therapieform angewendet wird und in welchem Land die Studie stattfand.</p>
+<p style="margin: 0">Bordin hat die Allianz schon 1979 in drei Bereiche aufgeteilt, die bis heute die Grundlage der meisten Messinstrumente bilden<sup style="font-size: 12px; color: #8A5A3F">2</sup>:</p>
+<ul style="margin: 0; padding-left: 26px; display: flex; flex-direction: column; gap: 10px"><li><b>Bindung:</b> Vertrauen, Wärme, das Gefühl, verstanden zu werden</li><li><b>Ziele:</b> Einigkeit darüber, wohin die Behandlung führen soll</li><li><b>Aufgaben:</b> Einigkeit darüber, wie man dorthin kommt</li></ul>
+<p style="margin: 0">Das betrifft nicht nur die Psychotherapie. Eine Metaanalyse in <i>Psychiatric Services</i> fand einen Zusammenhang zwischen der Arzt-Patienten-Beziehung und dem Erfolg psychopharmakologischer Behandlungen<sup style="font-size: 12px; color: #8A5A3F">3</sup>, und eine systematische Übersicht in <i>BMC Psychiatry</i> verband eine gute Allianz und Kommunikation mit besserer Adhärenz<sup style="font-size: 12px; color: #8A5A3F">4</sup>. In der Psychiatrie ist das zentral: Unsere Medikamente haben Nebenwirkungen, die Wirkung setzt oft verzögert ein, und viele Patient:innen setzen sie ab. Ob jemand trotzdem dabeibleibt, hängt stark davon ab, ob er oder sie der behandelnden Person vertraut und die Ziele teilt.</p>
+<p style="margin: 0">Ehrlicherweise muss man sagen: Die Daten sind korrelativ, und die Allianz erklärt nur einen bescheidenen Teil der Varianz im Ergebnis. Ihr Vorteil gegenüber Diagnose, Schweregrad oder sozialer Situation ist aber, dass Kliniker:innen sie in jeder Sitzung selbst beeinflussen können.</p>
+<p style="margin: 0">Und hier liegt das eigentliche Problem: Erfahrung allein macht nicht besser. In einer Längsschnittstudie mit 170 Therapeut:innen und 6'591 Patient:innen verbesserten sich die Ergebnisse mit den Jahren im Durchschnitt nicht<sup style="font-size: 12px; color: #8A5A3F">5</sup>, ein Befund, der in Deutschland repliziert wurde<sup style="font-size: 12px; color: #8A5A3F">6</sup>. Wer besser werden will, braucht gezieltes Feedback. Jahre im Beruf ersetzen das nicht.</p>
+<h2 style="margin: 16px 0 0 0; font-family: 'Libre Baskerville', Georgia, serif; font-size: 28px; line-height: 1.25; font-weight: 400; letter-spacing: -0.035em; color: #14212F">Das Problem mit dem Goldstandard</h2>
+<p style="margin: 0">Wer als Psychotherapeut:in ausgebildet wurde, weiss es: Nichts zeigt so deutlich, wie man im Gespräch wirkt, wie das eigene Video. Man sieht die Frage, die zu früh kam, die Pause, die man nicht ausgehalten hat, die Bemerkung der Patientin, die man überhört hat.</p>
+<p style="margin: 0">Im klinischen Alltag gibt es diese Aufnahmen aber kaum. Die Kamera muss aufgestellt werden, die Einwilligung eingeholt, die Datei sicher gespeichert. Viele Patient:innen fühlen sich vor der Kamera unwohl, gerade bei Misstrauen, Scham oder psychotischem Erleben. Viele Therapeut:innen auch. Und wer supervidiert, hat selten Zeit, sich 50 Minuten Video anzuschauen. Das Ergebnis sind wenige Aufnahmen pro Jahr, und oft sind es die Sitzungen, die man ohnehin gut fand.</p>
+<p style="margin: 0">Das Transkript des Ambient Scribes löst die meisten dieser Probleme. Es entsteht ohnehin, braucht keine zusätzliche Technik, liegt für jede Sitzung vor und ist nicht nach Sympathie ausgewählt. Was fehlt, ist das Nonverbale: Mimik, Haltung, Tonfall. Das Transkript ersetzt das Video also nicht, macht aber regelmässiges Feedback zur Gesprächsführung zum ersten Mal praktikabel.</p>
+<h2 style="margin: 16px 0 0 0; font-family: 'Libre Baskerville', Georgia, serif; font-size: 28px; line-height: 1.25; font-weight: 400; letter-spacing: -0.035em; color: #14212F">So funktioniert es</h2>
+<ol style="margin: 0; padding-left: 26px; display: flex; flex-direction: column; gap: 10px"><li>Die Sitzung läuft wie gewohnt mit dem Ambient Scribe, mit der üblichen Einwilligung der Patient:in.</li><li>Nach dem Gespräch wird das Transkript zusätzlich an einen Feedback-Prompt übergeben.</li><li>Die Therapeut:in erhält innert einer Minute drei Stärken und drei Verbesserungsvorschläge, jeweils mit Zitat aus dem Gespräch und einer alternativen Formulierung.</li><li>Sie oder er wählt daraus einen Fokus für die nächste Sitzung.</li><li>In der Supervision werden wiederkehrende Muster besprochen statt einzelner Fehler.</li></ol>
+<p style="margin: 0">Das Feedback prüft dabei fünf Dinge:</p>
+<ul style="margin: 0; padding-left: 26px; display: flex; flex-direction: column; gap: 10px"><li><b>Bindung:</b> Wird validiert, Empathie gezeigt, auf Spannungen reagiert? Werden Brüche in der Beziehung bemerkt und angesprochen?</li><li><b>Ziele:</b> Werden die Ziele der Patient:in erfragt, in ihren eigenen Worten aufgenommen und gemeinsam vereinbart?</li><li><b>Aufgaben:</b> Ist klar, was in der Sitzung und bis zur nächsten passiert, etwa bei Übungen oder Medikation, und hat die Patient:in dem zugestimmt?</li><li><b>Verpasste Türöffner:</b> Andeutungen wie «zu Hause ist es gerade etwas viel», die nicht aufgegriffen wurden. Thomas Gordon hat den Begriff geprägt; in der Praxis sind es oft die wichtigsten Sätze einer Sitzung.</li><li><b>Gewaltfreie Kommunikation nach Rosenberg:</b> Beobachtung statt Bewertung, Gefühle und Bedürfnisse benennen, Bitten statt Forderungen. Dazu kommen einfache Merkmale der Gesprächsführung wie Redeanteil, Unterbrechungen, offene Fragen und zu frühe Ratschläge.</li></ul>
+<h3 style="margin: 8px 0 0 0; font-family: 'Libre Baskerville', Georgia, serif; font-size: 22px; line-height: 1.3; font-weight: 400; letter-spacing: -0.025em; color: #14212F">Warum verpasste Türöffner so viel kosten</h3>
+<p style="margin: 0">Jede erfahrene Therapeut:in kennt diese Momente. Eine Patientin öffnet sich für einen Augenblick und spricht ein Thema an, das sie bisher vermieden hat, weil es unangenehm, schambesetzt oder lange verdrängt war. Oft ist es genau das Thema, das für sie am wichtigsten wäre. Mit einem Halbsatz bietet sie die Chance, es gemeinsam zu explorieren.</p>
+<p style="margin: 0">Im Gespräch geht dieser Moment leicht verloren. Man folgt dem Ablauf, den man sich zu Beginn der Sitzung vorgenommen hat, bleibt beim gerade besprochenen Thema oder ist schon bei der nächsten Frage. Erst später zeigt sich, dass hier die Gelegenheit lag, viel früher am eigentlichen Problem zu arbeiten. Besonders häufig ist das bei Traumata: Die erste Andeutung kommt beiläufig, und wenn niemand sie behutsam aufgreift, kann es Wochen oder Monate dauern, bis sich die Patientin wieder so weit öffnet.</p>
+<p style="margin: 0">Im Transkript lassen sich solche Stellen gut finden, weil das Modell nicht unter dem Zeitdruck des Gesprächs steht. Das Feedback markiert, wo ein Satz liegen geblieben ist, und schlägt eine mögliche Reaktion vor, etwa: «Sie haben vorhin kurz erwähnt, dass es zu Hause gerade viel ist. Mögen Sie mir mehr dazu erzählen?» Mit der Zeit schärft das den Blick für diese Momente schon während der Sitzung.</p>
+<h2 style="margin: 16px 0 0 0; font-family: 'Libre Baskerville', Georgia, serif; font-size: 28px; line-height: 1.25; font-weight: 400; letter-spacing: -0.035em; color: #14212F">Was erste Studien zeigen</h2>
+<p style="margin: 0">Die Idee ist nicht aus der Luft gegriffen. In einer randomisierten Studie mit 300 Peer-Berater:innen auf der Plattform TalkLife erhielt die Hälfte während des Schreibens KI-Feedback zur Empathie ihrer Antworten<sup style="font-size: 12px; color: #8A5A3F">7</sup>. Die Empathie stieg insgesamt um knapp 20 Prozent, bei Personen, die sich mit dem Unterstützen schwertaten, sogar um fast 39 Prozent. Die Teilnehmenden wurden dabei nicht abhängig von der KI und berichteten mehr Selbstwirksamkeit.</p>
+<p style="margin: 0">Auch die Messung selbst funktioniert zunehmend. Eine 2026 in <i>JMIR Mental Health</i> publizierte Analyse von rund 2'000 Stunden Psychotherapie-Transkripten zeigte, dass LLM-basierte Einschätzungen von Empathie und Rapport gut mit menschlichen Ratings übereinstimmen<sup style="font-size: 12px; color: #8A5A3F">8</sup>. Und in einer randomisierten Studie mit 94 angehenden Berater:innen nahm die Empathie ohne Feedback mit der Zeit ab, während die Gruppe mit KI-Feedback sie halten konnte<sup style="font-size: 12px; color: #8A5A3F">9</sup>.</p>
+<p style="margin: 0">Was noch fehlt: eine Studie im psychiatrischen Alltag, mit echten Scribe-Transkripten und der Allianz aus Patientensicht als Endpunkt. Genau das wäre der nächste sinnvolle Schritt.</p>
+<h2 style="margin: 16px 0 0 0; font-family: 'Libre Baskerville', Georgia, serif; font-size: 28px; line-height: 1.25; font-weight: 400; letter-spacing: -0.035em; color: #14212F">Der Prompt</h2>
+<p style="margin: 0">Der folgende Prompt ist bewusst einfach gehalten. Er lässt sich in jeder datenschutzkonformen LLM-Umgebung verwenden, in der die Klinik ohnehin mit den Transkripten arbeitet.</p>
+<div style="background: #FFFFFF; border: 1px solid #DCE1DE; border-radius: 8px; overflow: hidden">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 12px; padding: 8px 12px 8px 18px; border-bottom: 1px solid #DCE1DE; background: #F7F7F4"><span style="font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 700; color: #8A5A3F">Feedback-Prompt</span><button type="button" onclick="navigator.clipboard.writeText(document.getElementById('feedback-prompt').innerText); this.textContent='Kopiert';" style="min-height: 44px; padding: 0 16px; border: 1px solid #DCE1DE; background: #FFFFFF; border-radius: 6px; font: inherit; font-size: 14px; color: #14212F; cursor: pointer">Prompt kopieren</button></div>
+<pre id="feedback-prompt" style="margin: 0; padding: 18px 20px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 14px; line-height: 1.6; color: #24323D; white-space: pre-wrap; overflow-wrap: anywhere">Rolle: Du bist eine erfahrene Supervisorin für Psychotherapie und psychiatrische Gesprächsführung. Du gibst einer Kollegin oder einem Kollegen in Weiterbildung kollegiales, konkretes und wertschätzendes Feedback.
+
+Aufgabe: Analysiere das folgende Transkript einer Sitzung. Beurteile ausschliesslich die Kommunikation der behandelnden Fachperson. Beurteile nicht die Patientin oder den Patienten. Stelle keine Diagnosen und mache keine Aussagen zu Behandlung, Medikation oder Risiko.
+
+Achte auf:
+1. Therapeutische Allianz in drei Bereichen:
+   - Bindung: Wärme, Empathie, Validierung, Umgang mit Spannungen oder Brüchen
+   - Ziele: Werden die Ziele der Patientin oder des Patienten erfragt, aufgenommen und gemeinsam vereinbart?
+   - Aufgaben: Sind die nächsten Schritte gemeinsam erarbeitet und nachvollziehbar?
+2. Verpasste Türöffner: Andeutungen von Gefühlen, Sorgen oder Themen, die nicht aufgegriffen wurden.
+3. Gewaltfreie Kommunikation: Beobachtung statt Bewertung, Gefühle und Bedürfnisse benennen, Bitten statt Forderungen.
+4. Gesprächsführung: Redeanteil, Unterbrechungen, offene und geschlossene Fragen, verfrühte Ratschläge.
+
+Ausgabe:
+- 3 Dinge, die gut gelungen sind
+- 3 Dinge mit Verbesserungspotenzial
+Zu jedem Punkt: (a) ein kurzes wörtliches Zitat aus dem Transkript, (b) der betroffene Bereich, (c) warum es für die Allianz wichtig ist, (d) bei Verbesserungen eine konkrete alternative Formulierung.
+- Zum Schluss: ein einziger Fokus für die nächste Sitzung.
+
+Regeln:
+- Stütze jede Aussage auf eine Stelle im Transkript. Wenn du unsicher bist, sag es.
+- Nonverbales ist im Transkript nicht sichtbar. Ziehe daraus keine Schlüsse.
+- Schreibe kurz, freundlich und auf Augenhöhe, höchstens 300 Wörter.
+
+Transkript:
+[Transkript einfügen]</pre>
+</div>
+<p style="margin: 0">Zwei Details sind wichtig. Die Begrenzung auf drei plus drei Punkte hält das Feedback verdaulich; niemand liest nach jeder Sitzung eine Seite Kritik. Und das Verbot, über Diagnose, Behandlung oder Risiko zu sprechen, ist kein stilistisches Detail. Es hält den Use Case regulatorisch dort, wo er hingehört (siehe unten).</p>
+<h2 style="margin: 16px 0 0 0; font-family: 'Libre Baskerville', Georgia, serif; font-size: 28px; line-height: 1.25; font-weight: 400; letter-spacing: -0.035em; color: #14212F">Was das für Vorgesetzte bedeutet</h2>
+<p style="margin: 0">Einer der häufigsten Einwände gegen KI in der Dokumentation kommt aus der Weiterbildung: Wer seine Berichte nicht mehr selbst schreibt, denkt auch weniger selbst über die Behandlung nach. Man spricht von Deskilling, bei Berufseinsteiger:innen von No-Skilling, weil die Kompetenz gar nie aufgebaut wird. Für Vorgesetzte fällt zudem ein bewährter Indikator weg: Der Bericht zeigt nicht mehr, wie eine Assistenzärztin oder ein Assistenzpsychologe denkt.</p>
+<p style="margin: 0">Der Einwand ist berechtigt. Derselbe Scribe eröffnet aber die Chance, eine Kompetenz aufzubauen, die für den Behandlungserfolg wichtiger ist als das Verfassen von Berichten: die Gestaltung der therapeutischen Beziehung. Gewaltfreie Kommunikation, eine tragfähige Allianz und ein Gespür für die entscheidenden Momente einer Sitzung lernt man vor allem durch wiederholtes, konkretes Feedback. Genau das wird mit dem Transkript möglich.</p>
+<blockquote style="margin: 16px 0; padding: 4px 0 4px 28px; border-left: 2px solid #AB775B; font-family: 'Libre Baskerville', Georgia, serif; font-size: 25px; line-height: 1.45; letter-spacing: -0.02em; color: #14212F">Was an Schreibkompetenz verloren geht, kann an Gesprächskompetenz gewonnen werden.</blockquote>
+<p style="margin: 0">Und Vorgesetzte sehen damit, wie jemand mit Patient:innen spricht, was bisher fast nur im Video oder bei einer seltenen Hospitation sichtbar war.</p>
+<p style="margin: 0">Für Oberpsycholog:innen, Oberärzt:innen und Chefärzt:innen ergeben sich daraus drei konkrete Vorteile:</p>
+<ul style="margin: 0; padding-left: 26px; display: flex; flex-direction: column; gap: 10px"><li><b>Weiterbildung gezielt steuern:</b> Muster über Wochen sind aussagekräftiger als ein einzelnes Gespräch. Wer regelmässig Türöffner überhört oder zwar eine warme Beziehung aufbaut, aber selten gemeinsame Ziele vereinbart, braucht ein anderes Training als jemand, der zu früh Ratschläge gibt.</li><li><b>Supervision effizienter machen:</b> Statt eine Sitzung aus der Erinnerung nachzuerzählen, bespricht man zwei, drei konkrete Stellen mit Zitat.</li><li><b>Entwicklung nachvollziehbar machen:</b> Fortschritte werden über die Zeit sichtbar, für die Vorgesetzten und für die Person selbst.</li></ul>
+<p style="margin: 0">Am meisten Aussagekraft hat das Feedback, wenn man es mit der Allianz aus Patientensicht kombiniert, etwa mit einem kurzen Fragebogen wie dem WAI-SR nach einigen Sitzungen. Dann steht neben der Einschätzung des Modells auch die Erfahrung der Patient:in, und man sieht, ob sich veränderte Gesprächsführung tatsächlich in einer besseren Allianz niederschlägt.</p>
+<p style="margin: 0">Wichtig ist die Rolle des Instruments. Das LLM-Feedback ist eine strukturierte, wiederholbare Einschätzung, aber noch kein validiertes Messinstrument. Für formale Beurteilungen in der Weiterbildung ist es eine Quelle unter mehreren, neben Supervision, Hospitation und Rückmeldungen der Patient:innen. Wie es organisatorisch eingebettet werden muss, damit es ein Lern- und kein Kontrollinstrument ist, folgt unten.</p>
+<h2 style="margin: 16px 0 0 0; font-family: 'Libre Baskerville', Georgia, serif; font-size: 28px; line-height: 1.25; font-weight: 400; letter-spacing: -0.035em; color: #14212F">Off-label, aber kein Medizinprodukt</h2>
+<p style="margin: 0">Ambient Scribes werden als Dokumentationshilfe verkauft. Wer das Transkript für Feedback zur Gesprächsführung nutzt, verlässt diese Zweckbestimmung. Das ist ein Off-Label-Use, aber einer, der den Scribe nicht zum Medizinprodukt macht.</p>
+<p style="margin: 0">Der Grund liegt in der Definition. Nach der EU-Leitlinie MDCG 2019-11, an der sich auch die Schweiz orientiert, ist Software nur dann ein Medizinprodukt, wenn sie für einzelne Patient:innen einen medizinischen Zweck erfüllt, etwa bei Diagnose, Überwachung oder Behandlung<sup style="font-size: 12px; color: #8A5A3F">10</sup>. Feedback zur Kommunikation richtet sich an die Fachperson. Es macht keine Aussage über die Patient:in, schlägt keine Diagnose und keine Therapie vor. Damit ist es eher mit einer Weiterbildungssoftware vergleichbar als mit einem klinischen Entscheidungsunterstützungssystem.</p>
+<h2 style="margin: 16px 0 0 0; font-family: 'Libre Baskerville', Georgia, serif; font-size: 28px; line-height: 1.25; font-weight: 400; letter-spacing: -0.035em; color: #14212F">Was die Klinik vorher klären sollte</h2>
+<ul style="margin: 0; padding-left: 26px; display: flex; flex-direction: column; gap: 10px"><li><b>Patient:innen informieren.</b> Die Einwilligung zum Scribe deckt meist nur die Dokumentation ab. Wenn das Transkript auch für Feedback an die Behandelnden verwendet wird, gehört dieser Zweck in die Patienteninformation, und das Transkript sollte danach gelöscht werden.</li><li><b>Lernen statt überwachen.</b> In der Schweiz verbietet Art. 26 der Verordnung 3 zum Arbeitsgesetz Systeme, die das Verhalten der Mitarbeitenden am Arbeitsplatz überwachen sollen<sup style="font-size: 12px; color: #8A5A3F">11</sup>. Laut EDÖB ist ein System unzulässig, wenn die Überwachung des Verhaltens sein einziger oder hauptsächlicher Zweck ist<sup style="font-size: 12px; color: #8A5A3F">12</sup>. Das Feedback muss deshalb klar als Weiterbildungsinstrument gestaltet sein: transparent eingeführt, mit den Mitarbeitenden vereinbart, primär an die Therapeut:in selbst gerichtet. Keine Ranglisten und keine Personalentscheide auf dieser Grundlage allein.</li><li><b>Grenzen des Modells kennen.</b> Ein LLM kann Ironie verkennen, kulturelle Nuancen übersehen und sieht kein Nonverbales. Das Feedback ist ein Anlass zur Reflexion, kein Urteil.</li></ul>
+<section aria-label="Literatur" style="margin-top: 24px; padding-top: 24px; border-top: 1px solid #DCE1DE; display: flex; flex-direction: column; gap: 12px; font-size: 15px; line-height: 1.6; color: #40515A">
+<h2 style="margin: 0; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 700; color: #4D5966">Literatur</h2>
+<ol style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px">
+<li>Flückiger C, Del Re AC, Wampold BE, Horvath AO. The alliance in adult psychotherapy: a meta-analytic synthesis. Psychotherapy. 2018;55(4):316–340. · <a href="https://doi.org/10.1037/pst0000172" style="color: #1D5E5A">doi:10.1037/pst0000172</a></li>
+<li>Bordin ES. The generalizability of the psychoanalytic concept of the working alliance. Psychotherapy: Theory, Research &amp; Practice. 1979;16(3):252–260.</li>
+<li>Totura CMW, Fields SA, Karver MS. The role of the therapeutic relationship in psychopharmacological treatment outcomes: a meta-analytic review. Psychiatr Serv. 2018;69(1):41–47. · <a href="https://doi.org/10.1176/appi.ps.201700114" style="color: #1D5E5A">doi:10.1176/appi.ps.201700114</a></li>
+<li>Thompson L, McCabe R. The effect of clinician-patient alliance and communication on treatment adherence in mental health care: a systematic review. BMC Psychiatry. 2012;12:87. · <a href="https://doi.org/10.1186/1471-244X-12-87" style="color: #1D5E5A">doi:10.1186/1471-244X-12-87</a></li>
+<li>Goldberg SB, Rousmaniere T, Miller SD, et al. Do psychotherapists improve with time and experience? A longitudinal analysis of outcomes in a clinical setting. J Couns Psychol. 2016;63(1):1–11. · <a href="https://doi.org/10.1037/cou0000131" style="color: #1D5E5A">doi:10.1037/cou0000131</a></li>
+<li>Germer S, et al. Does practice really make perfect? A longitudinal analysis of the relationship between therapist experience and therapy outcome: a replication of Goldberg, Rousmaniere, et al. (2016). J Couns Psychol. 2022;69.</li>
+<li>Sharma A, Lin IW, Miner AS, Atkins DC, Althoff T. Human–AI collaboration enables more empathic conversations in text-based peer-to-peer mental health support. Nat Mach Intell. 2023;5:46–57. · <a href="https://doi.org/10.1038/s42256-022-00593-2" style="color: #1D5E5A">doi:10.1038/s42256-022-00593-2</a></li>
+<li>Modeling of therapist-client dynamics in psychotherapy using large language model–based assessments: retrospective observational study of 1573 psychotherapy sessions. JMIR Ment Health. 2026;e95389. · <a href="https://mental.jmir.org/2026/1/e95389" style="color: #1D5E5A">JMIR</a></li>
+<li>Can LLM-simulated practice and feedback upskill human counselors? A randomized study with 90+ novice counselors. 2026. · <a href="https://arxiv.org/abs/2505.02428" style="color: #1D5E5A">arXiv:2505.02428</a></li>
+<li>Medical Device Coordination Group. MDCG 2019-11: Guidance on qualification and classification of software in Regulation (EU) 2017/745 – MDR and Regulation (EU) 2017/746 – IVDR. · <a href="https://health.ec.europa.eu/document/download/b45335c5-1679-4c71-a91c-fc7a4d37f12b_en" style="color: #1D5E5A">PDF</a></li>
+<li>SECO. Wegleitung zur Verordnung 3 zum Arbeitsgesetz, Art. 26: Überwachung der Arbeitnehmer. 2023. · <a href="https://www.seco.admin.ch/dam/de/sd-web/8lyeSNQ1DUCs/ArGV3-Artikel-26-SECO-AB-2023-DE.pdf" style="color: #1D5E5A">PDF</a></li>
+<li>Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter (EDÖB). Monitoring systems in the workplace. · <a href="https://www.edoeb.admin.ch/en/monitoring-systems-in-the-workplace" style="color: #1D5E5A">edoeb.admin.ch</a></li>
+</ol>
+</section>
+</div>
+</div>
+</article>
+
+<section style="padding: 0 clamp(20px, 5vw, 48px) clamp(48px, 6vw, 72px)">
+<div style="max-width: 680px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+<span style="font-size: 14px; font-weight: 600; margin-right: 6px">Teilen</span>
+<a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fmajadobelsek.com%2Fde%2Farticles%2Fambient-scribe-supervisor" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 1px solid #DCE1DE; background: #FFFFFF; border-radius: 6px; color: #14212F; text-decoration: none; font-size: 14px">LinkedIn</a>
+<a href="#" onclick="navigator.clipboard.writeText(location.href); this.textContent='Link kopiert'; return false;" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 1px solid #DCE1DE; background: #FFFFFF; border-radius: 6px; color: #14212F; text-decoration: none; font-size: 14px">Link kopieren</a>
+<a href="mailto:?subject=Der%20Ambient%20Scribe%20als%20Supervisor%3A%20KI-Feedback%20zur%20therapeutischen%20Allianz&amp;body=https%3A%2F%2Fmajadobelsek.com%2Fde%2Farticles%2Fambient-scribe-supervisor" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 1px solid #DCE1DE; background: #FFFFFF; border-radius: 6px; color: #14212F; text-decoration: none; font-size: 14px">E-Mail</a>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #DCE1DE; border-radius: 8px; padding: 22px 24px; display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 700; color: #8A5A3F">Diesen Essay zitieren</span>
+<span style="font-size: 15px; line-height: 1.6; color: #2F3B48">Dobelsek M. Der Ambient Scribe als Supervisor: KI-Feedback zur therapeutischen Allianz. majadobelsek.com. 8. Dezember 2026. Verfügbar unter: majadobelsek.com/de/articles/ambient-scribe-supervisor</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: center; padding: 24px; background: #E4EFED; border-radius: 8px">
+<img src="../../images/portrait.jpg?v=2" alt="" aria-hidden="true" style="width: 72px; height: 72px; border-radius: 50%; object-fit: cover; object-position: 38% 25%; flex: 0 0 72px">
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Libre Baskerville', Georgia, serif; font-size: 19px; letter-spacing: -0.02em">Über die Autorin</span>
+<span style="font-size: 15px; line-height: 1.6; color: #2F3B48">Dr. med. Maja Dobelsek ist Psychiaterin an der Psychiatrie St. Gallen und Doktorandin an der Universität St. Gallen (HSG), wo sie eine kontrollierte Studie zu einem KI-Ambient-Scribe im psychiatrischen Alltag leitet.</span>
+<a href="../about.html" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; color: #1D5E5A; font-weight: 600; font-size: 15px">Mehr über mich</a>
+</div>
+</div>
+</div>
+</section>
+
+<section style="background: #FFFFFF; border-top: 1px solid #DCE1DE; padding: clamp(48px, 6vw, 80px) clamp(20px, 5vw, 48px)">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px">
+<h2 style="margin: 0; font-family: 'Libre Baskerville', Georgia, serif; font-size: clamp(24px, 2.4vw, 32px); line-height: 1.2; font-weight: 400; letter-spacing: -0.035em">Weiterlesen</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 20px">
+<a href="ai-scribe-decision-tool.html" style="background: #F7F7F4; border: 1px solid #DCE1DE; border-radius: 8px; padding: 26px; display: flex; flex-direction: column; gap: 10px; text-decoration: none; color: #14212F">
+<span style="font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 700; color: #8A5A3F">Essay · Ambient Scribes</span>
+<span style="font-family: 'Libre Baskerville', Georgia, serif; font-size: 20px; line-height: 1.35; letter-spacing: -0.02em">Wann wird ein medizinischer KI-Scribe zum Entscheidungstool?</span>
+</a>
+<a href="ai-scribes-clinical-workflow.html" style="background: #F7F7F4; border: 1px solid #DCE1DE; border-radius: 8px; padding: 26px; display: flex; flex-direction: column; gap: 10px; text-decoration: none; color: #14212F">
+<span style="font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 700; color: #8A5A3F">Leitfaden · Ambient Scribes</span>
+<span style="font-family: 'Libre Baskerville', Georgia, serif; font-size: 20px; line-height: 1.35; letter-spacing: -0.02em">KI-Ambient-Scribes in der Psychiatrie: der neue klinische Arbeitsablauf</span>
+</a>
+</div>
+</div>
+</section>
+
+</main>
+
+<!-- SITE FOOTER (small; standalone) -->
+<footer style="background: #14212F; color: #C9D1D6; padding: 36px clamp(20px, 5vw, 48px)">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; font-size: 13px">
+<span>© 2026 Dr. med. Maja Dobelsek · Persönliche berufliche Website · kein klinisches Angebot</span>
+<span style="display: flex; gap: 20px"><a href="../../impressum.html" style="color: #C9D1D6">Impressum</a><a href="../../datenschutz.html" style="color: #C9D1D6">Datenschutz</a></span>
+</div>
+</footer>
+
+</div>
+<script data-goatcounter="https://majadobelsek.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
